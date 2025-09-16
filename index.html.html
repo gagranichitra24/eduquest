@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" class="h-full">
+<head>
+  <!-- head-start -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Rural Edu Fun</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="../../public/logo.svg">
+  <link rel="stylesheet" href="../../public/tailwind.css">
+  <!-- head-end -->
+</head>
+<body class="min-h-full bg-[url('../../public/bg-pattern.svg')] bg-repeat font-body text-brand-dark">
+  <!-- navbar-start -->
+  <header class="bg-brand-yellow/95 backdrop-blur border-b-4 border-brand-dark sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="home.html" class="flex items-center gap-3">
+        <img src="../../public/logo.svg" alt="Rural Edu Fun" class="h-10 w-auto">
+        <span class="font-display text-xl">Rural Edu Fun</span>
+      </a>
+      <button class="md:hidden badge-filter bg-brand-green text-white" data-menu-btn>Menu</button>
+      <nav class="hidden md:flex items-center gap-4 font-body" data-menu>
+        <a class="badge-filter bg-white" href="home.html">Home</a>
+        <a class="badge-filter bg-white" href="games.html">Games</a>
+        <a class="badge-filter bg-white" href="about.html">About</a>
+        <a class="badge-filter bg-white" href="contact.html">Contact</a>
+        <a class="btn-cartoon" href="auth.html">Login / Sign Up</a>
+      </nav>
+    </div>
+  </header>
+  <!-- navbar-end -->
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 py-12 sm:py-20 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="font-display text-4xl sm:text-5xl md:text-6xl leading-tight">
+          Learning Made Fun for Rural India
+        </h1>
+        <p class="mt-4 text-lg sm:text-xl">Play. Learn. Grow.</p>
+        <div class="mt-8 flex gap-4">
+          <a href="games.html" class="btn-cartoon">Start Learning</a>
+          <a href="about.html" class="badge-filter bg-white">Why Us?</a>
+        </div>
+      </div>
+      <div class="md:justify-self-end">
+        <div class="card-cartoon p-6 bg-brand-green/20">
+          <img src="../../public/bg-pattern.svg" alt="Kids learning" class="w-full h-48 object-cover rounded-bubble border-4 border-brand-dark">
+          <p class="mt-4 font-medium">Colorful, cartoonish games that make learning joyful.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="max-w-7xl mx-auto px-4 py-12 grid md:grid-cols-3 gap-6">
+    <div class="card-cartoon p-6 bg-white">
+      <h3 class="font-display text-2xl">Fun Games</h3>
+      <p class="mt-2">Interactive mini-games across subjects tailored for kids.</p>
+    </div>
+    <div class="card-cartoon p-6 bg-white">
+      <h3 class="font-display text-2xl">Learn Anytime</h3>
+      <p class="mt-2">Works on low-end devices and slow networks.</p>
+    </div>
+    <div class="card-cartoon p-6 bg-white">
+      <h3 class="font-display text-2xl">Track Progress</h3>
+      <p class="mt-2">Simple reports for students, parents, and teachers.</p>
+    </div>
+  </section>
+
+  <!-- Testimonials Carousel -->
+  <section class="max-w-7xl mx-auto px-4 py-12">
+    <h2 class="font-display text-3xl mb-6">What learners say</h2>
+    <div class="card-cartoon p-6 bg-white" data-carousel>
+      <div data-slide>
+        <p class="text-lg">“Math is now my favorite subject! The games are so fun.”</p>
+        <p class="mt-2 font-semibold">— Asha, Class 4</p>
+      </div>
+      <div class="hidden" data-slide>
+        <p class="text-lg">“I practice English every day. I can see my progress.”</p>
+        <p class="mt-2 font-semibold">— Raju, Class 5</p>
+      </div>
+      <div class="hidden" data-slide>
+        <p class="text-lg">“As a teacher, I love the quick quizzes and reports.”</p>
+        <p class="mt-2 font-semibold">— Sunita, Teacher</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer-start -->
+  <footer class="mt-16 bg-brand-green text-brand-dark border-t-4 border-brand-dark">
+    <div class="max-w-7xl mx-auto px-4 py-8 grid md:grid-cols-3 gap-6 items-center">
+      <div class="flex items-center gap-3">
+        <img src="../../public/logo.svg" class="h-10" alt="logo">
+        <p class="font-display text-lg">Learning Made Fun</p>
+      </div>
+      <p class="text-sm md:text-center">© <span id="year"></span> Rural Edu Fun. All rights reserved.</p>
+      <div class="flex gap-3 md:justify-end">
+        <a href="about.html" class="badge-filter bg-white">About</a>
+        <a href="contact.html" class="badge-filter bg-white">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <!-- footer-end -->
+
+  <!-- scripts-start -->
+  <script type="module">
+    import { initCarousel } from "../scripts/main.js";
+    document.getElementById('year')?.append(new Date().getFullYear());
+    initCarousel();
+  </script>
+  <!-- scripts-end -->
+</body>
+</html>
+
+
